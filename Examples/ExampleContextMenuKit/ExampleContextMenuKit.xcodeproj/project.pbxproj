@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		FE4DD6902E8E60B400701A80 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FE4DD6712E8E60B200701A80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE4DD6782E8E60B200701A80;
+			remoteInfo = ExampleContextMenuKit;
+		};
+		FE4DD69A2E8E60B400701A80 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FE4DD6712E8E60B200701A80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE4DD6782E8E60B200701A80;
+			remoteInfo = ExampleContextMenuKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FE4DD6792E8E60B200701A80 /* ExampleContextMenuKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExampleContextMenuKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE4DD68F2E8E60B400701A80 /* ExampleContextMenuKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExampleContextMenuKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE4DD6992E8E60B400701A80 /* ExampleContextMenuKitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExampleContextMenuKitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FE4DD6A12E8E60B400701A80 /* Exceptions for "ExampleContextMenuKit" folder in "ExampleContextMenuKit" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FE4DD6782E8E60B200701A80 /* ExampleContextMenuKit */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		FE4DD67B2E8E60B200701A80 /* ExampleContextMenuKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FE4DD6A12E8E60B400701A80 /* Exceptions for "ExampleContextMenuKit" folder in "ExampleContextMenuKit" target */,
+			);
+			path = ExampleContextMenuKit;
+			sourceTree = "<group>";
+		};
+		FE4DD6922E8E60B400701A80 /* ExampleContextMenuKitTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ExampleContextMenuKitTests;
+			sourceTree = "<group>";
+		};
+		FE4DD69C2E8E60B400701A80 /* ExampleContextMenuKitUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ExampleContextMenuKitUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE4DD6762E8E60B200701A80 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE4DD68C2E8E60B400701A80 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE4DD6962E8E60B400701A80 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FE4DD6702E8E60B200701A80 = {
+			isa = PBXGroup;
+			children = (
+				FE4DD67B2E8E60B200701A80 /* ExampleContextMenuKit */,
+				FE4DD6922E8E60B400701A80 /* ExampleContextMenuKitTests */,
+				FE4DD69C2E8E60B400701A80 /* ExampleContextMenuKitUITests */,
+				FE4DD67A2E8E60B200701A80 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE4DD67A2E8E60B200701A80 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE4DD6792E8E60B200701A80 /* ExampleContextMenuKit.app */,
+				FE4DD68F2E8E60B400701A80 /* ExampleContextMenuKitTests.xctest */,
+				FE4DD6992E8E60B400701A80 /* ExampleContextMenuKitUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE4DD6782E8E60B200701A80 /* ExampleContextMenuKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE4DD6A22E8E60B400701A80 /* Build configuration list for PBXNativeTarget "ExampleContextMenuKit" */;
+			buildPhases = (
+				FE4DD6752E8E60B200701A80 /* Sources */,
+				FE4DD6762E8E60B200701A80 /* Frameworks */,
+				FE4DD6772E8E60B200701A80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FE4DD67B2E8E60B200701A80 /* ExampleContextMenuKit */,
+			);
+			name = ExampleContextMenuKit;
+			packageProductDependencies = (
+			);
+			productName = ExampleContextMenuKit;
+			productReference = FE4DD6792E8E60B200701A80 /* ExampleContextMenuKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FE4DD68E2E8E60B400701A80 /* ExampleContextMenuKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE4DD6A72E8E60B400701A80 /* Build configuration list for PBXNativeTarget "ExampleContextMenuKitTests" */;
+			buildPhases = (
+				FE4DD68B2E8E60B400701A80 /* Sources */,
+				FE4DD68C2E8E60B400701A80 /* Frameworks */,
+				FE4DD68D2E8E60B400701A80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE4DD6912E8E60B400701A80 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FE4DD6922E8E60B400701A80 /* ExampleContextMenuKitTests */,
+			);
+			name = ExampleContextMenuKitTests;
+			packageProductDependencies = (
+			);
+			productName = ExampleContextMenuKitTests;
+			productReference = FE4DD68F2E8E60B400701A80 /* ExampleContextMenuKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FE4DD6982E8E60B400701A80 /* ExampleContextMenuKitUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE4DD6AA2E8E60B400701A80 /* Build configuration list for PBXNativeTarget "ExampleContextMenuKitUITests" */;
+			buildPhases = (
+				FE4DD6952E8E60B400701A80 /* Sources */,
+				FE4DD6962E8E60B400701A80 /* Frameworks */,
+				FE4DD6972E8E60B400701A80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE4DD69B2E8E60B400701A80 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FE4DD69C2E8E60B400701A80 /* ExampleContextMenuKitUITests */,
+			);
+			name = ExampleContextMenuKitUITests;
+			packageProductDependencies = (
+			);
+			productName = ExampleContextMenuKitUITests;
+			productReference = FE4DD6992E8E60B400701A80 /* ExampleContextMenuKitUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE4DD6712E8E60B200701A80 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					FE4DD6782E8E60B200701A80 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					FE4DD68E2E8E60B400701A80 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = FE4DD6782E8E60B200701A80;
+					};
+					FE4DD6982E8E60B400701A80 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = FE4DD6782E8E60B200701A80;
+					};
+				};
+			};
+			buildConfigurationList = FE4DD6742E8E60B200701A80 /* Build configuration list for PBXProject "ExampleContextMenuKit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE4DD6702E8E60B200701A80;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE4DD67A2E8E60B200701A80 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE4DD6782E8E60B200701A80 /* ExampleContextMenuKit */,
+				FE4DD68E2E8E60B400701A80 /* ExampleContextMenuKitTests */,
+				FE4DD6982E8E60B400701A80 /* ExampleContextMenuKitUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE4DD6772E8E60B200701A80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE4DD68D2E8E60B400701A80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE4DD6972E8E60B400701A80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE4DD6752E8E60B200701A80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE4DD68B2E8E60B400701A80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE4DD6952E8E60B400701A80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FE4DD6912E8E60B400701A80 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE4DD6782E8E60B200701A80 /* ExampleContextMenuKit */;
+			targetProxy = FE4DD6902E8E60B400701A80 /* PBXContainerItemProxy */;
+		};
+		FE4DD69B2E8E60B400701A80 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE4DD6782E8E60B200701A80 /* ExampleContextMenuKit */;
+			targetProxy = FE4DD69A2E8E60B400701A80 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FE4DD6A32E8E60B400701A80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78GF963347;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ExampleContextMenuKit/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terranova.ContextMenuKit.ExampleContextMenuKit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FE4DD6A42E8E60B400701A80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78GF963347;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ExampleContextMenuKit/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terranova.ContextMenuKit.ExampleContextMenuKit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FE4DD6A52E8E60B400701A80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE4DD6A62E8E60B400701A80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FE4DD6A82E8E60B400701A80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78GF963347;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terranova.ContextMenuKit.ExampleContextMenuKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExampleContextMenuKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExampleContextMenuKit";
+			};
+			name = Debug;
+		};
+		FE4DD6A92E8E60B400701A80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78GF963347;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terranova.ContextMenuKit.ExampleContextMenuKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExampleContextMenuKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExampleContextMenuKit";
+			};
+			name = Release;
+		};
+		FE4DD6AB2E8E60B400701A80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78GF963347;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terranova.ContextMenuKit.ExampleContextMenuKitUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ExampleContextMenuKit;
+			};
+			name = Debug;
+		};
+		FE4DD6AC2E8E60B400701A80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78GF963347;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.terranova.ContextMenuKit.ExampleContextMenuKitUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ExampleContextMenuKit;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE4DD6742E8E60B200701A80 /* Build configuration list for PBXProject "ExampleContextMenuKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4DD6A52E8E60B400701A80 /* Debug */,
+				FE4DD6A62E8E60B400701A80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE4DD6A22E8E60B400701A80 /* Build configuration list for PBXNativeTarget "ExampleContextMenuKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4DD6A32E8E60B400701A80 /* Debug */,
+				FE4DD6A42E8E60B400701A80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE4DD6A72E8E60B400701A80 /* Build configuration list for PBXNativeTarget "ExampleContextMenuKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4DD6A82E8E60B400701A80 /* Debug */,
+				FE4DD6A92E8E60B400701A80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE4DD6AA2E8E60B400701A80 /* Build configuration list for PBXNativeTarget "ExampleContextMenuKitUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4DD6AB2E8E60B400701A80 /* Debug */,
+				FE4DD6AC2E8E60B400701A80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FE4DD6712E8E60B200701A80 /* Project object */;
+}
