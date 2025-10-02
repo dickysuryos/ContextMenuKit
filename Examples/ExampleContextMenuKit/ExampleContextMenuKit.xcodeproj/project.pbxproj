@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FE4DD6AF2E8E620700701A80 /* ContextMenuKit in Frameworks */ = {isa = PBXBuildFile; productRef = FE4DD6AE2E8E620700701A80 /* ContextMenuKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		FE4DD6902E8E60B400701A80 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +69,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FE4DD6AF2E8E620700701A80 /* ContextMenuKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +130,7 @@
 			);
 			name = ExampleContextMenuKit;
 			packageProductDependencies = (
+				FE4DD6AE2E8E620700701A80 /* ContextMenuKit */,
 			);
 			productName = ExampleContextMenuKit;
 			productReference = FE4DD6792E8E60B200701A80 /* ExampleContextMenuKit.app */;
@@ -208,6 +214,9 @@
 			);
 			mainGroup = FE4DD6702E8E60B200701A80;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FE4DD6AD2E8E620700701A80 /* XCRemoteSwiftPackageReference "ContextMenuKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FE4DD67A2E8E60B200701A80 /* Products */;
 			projectDirPath = "";
@@ -289,7 +298,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 78GF963347;
+				DEVELOPMENT_TEAM = 93V8F37ZL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ExampleContextMenuKit/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -317,7 +326,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 78GF963347;
+				DEVELOPMENT_TEAM = 93V8F37ZL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ExampleContextMenuKit/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -463,7 +472,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 78GF963347;
+				DEVELOPMENT_TEAM = 93V8F37ZL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MARKETING_VERSION = 1.0;
@@ -482,7 +491,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 78GF963347;
+				DEVELOPMENT_TEAM = 93V8F37ZL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MARKETING_VERSION = 1.0;
@@ -569,6 +578,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FE4DD6AD2E8E620700701A80 /* XCRemoteSwiftPackageReference "ContextMenuKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/dickysuryos/ContextMenuKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FE4DD6AE2E8E620700701A80 /* ContextMenuKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE4DD6AD2E8E620700701A80 /* XCRemoteSwiftPackageReference "ContextMenuKit" */;
+			productName = ContextMenuKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FE4DD6712E8E60B200701A80 /* Project object */;
 }

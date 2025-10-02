@@ -8,7 +8,6 @@
 import UIKit
 import SwiftUI
 
-@available(iOS 13.0, *)
 public final class CKKContextInteraction: NSObject, UIContextMenuInteractionDelegate {
     private let actionsProvider: () -> [ContextMenuAction]
     private let previewProvider: (() -> UIViewController?)?
@@ -44,7 +43,6 @@ public final class CKKContextInteraction: NSObject, UIContextMenuInteractionDele
     }
 }
 
-@available(iOS 13.0, *)
 public extension UIView {
     /// Attach a system context menu using ContextMenuKit actions.
     func attachContextMenuKit(
@@ -58,7 +56,6 @@ public extension UIView {
 }
 
 /// Simple helper to wrap a SwiftUI view as a UIKit preview controller.
-@available(iOS 13.0, *)
 public final class CKKHostingPreview<Content: View>: UIHostingController<Content> {
     public init(@ViewBuilder _ builder: () -> Content) {
         super.init(rootView: builder())
